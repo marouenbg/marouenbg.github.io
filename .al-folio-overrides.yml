@@ -1,0 +1,9 @@
+version: 1
+overrides:
+  _layouts/default.liquid:
+    owner: al_folio_core
+    gem_version: 1.0.9
+    upstream_path: _layouts/default.liquid
+    upstream_sha256: 4b713c35f7383692b99f4f1086123acbc3cb247e775a4cebe39985b5302fb9b2
+    local_sha256: b04b93e212bf409419fe9f77e4b98534c6e41a8a6adb031ad715770f48de5914
+    acknowledged_at: "2026-12-29"

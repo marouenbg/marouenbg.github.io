@@ -36,7 +36,7 @@ nav_order: 2
 <div style="background:rgba(255,169,77,0.10); border:1px solid rgba(255,169,77,0.30); border-radius:12px; padding:1.25rem 1.5rem; margin:1.25rem 0 2.75rem;">
   <p style="margin:0 0 .5rem;">Two of the coolest papers I came across each year.</p>
   <div style="display:flex; gap:1.1rem; align-items:baseline; margin-top:1rem;">
-    <span style="flex:0 0 3.2rem; font-weight:700; color:#e8590c; font-size:1.05rem;">2026</span>
+    <span style="flex:0 0 3.2rem; font-weight:700; color:var(--accent-orange); font-size:1.05rem;">2026</span>
     <ul style="margin:0; padding-left:1.1rem; line-height:1.7;">
       <li>
         <a href="https://www.cell.com/cell/fulltext/S0092-8674(26)00463-0" target="_blank" rel="noopener noreferrer">D-SPIN constructs regulatory network models from scRNA-seq that reveal organizing principles of perturbation response</a>
@@ -45,7 +45,7 @@ nav_order: 2
     </ul>
   </div>
   <div style="display:flex; gap:1.1rem; align-items:baseline; margin-top:1rem;">
-    <span style="flex:0 0 3.2rem; font-weight:700; color:#e8590c; font-size:1.05rem;">2025</span>
+    <span style="flex:0 0 3.2rem; font-weight:700; color:var(--accent-orange); font-size:1.05rem;">2025</span>
     <ul style="margin:0; padding-left:1.1rem; line-height:1.7;">
       <li>
         <a href="https://proceedings.mlr.press/v267/aiyappa25a.html" target="_blank" rel="noopener noreferrer">Implicit degree bias in the link prediction task</a>
@@ -54,7 +54,7 @@ nav_order: 2
     </ul>
   </div>
   <div style="display:flex; gap:1.1rem; align-items:baseline; margin-top:1rem;">
-    <span style="flex:0 0 3.2rem; font-weight:700; color:#e8590c; font-size:1.05rem;">2021</span>
+    <span style="flex:0 0 3.2rem; font-weight:700; color:var(--accent-orange); font-size:1.05rem;">2021</span>
     <ul style="margin:0; padding-left:1.1rem; line-height:1.7;">
       <li>
         <a href="https://www.pnas.org/doi/abs/10.1073/pnas.2104878118" target="_blank" rel="noopener noreferrer">Neural networks to learn protein sequence&ndash;function relationships from deep mutational scanning data</a>
@@ -63,7 +63,7 @@ nav_order: 2
     </ul>
   </div>
   <div style="display:flex; gap:1.1rem; align-items:baseline; margin-top:1rem;">
-    <span style="flex:0 0 3.2rem; font-weight:700; color:#e8590c; font-size:1.05rem;">2020</span>
+    <span style="flex:0 0 3.2rem; font-weight:700; color:var(--accent-orange); font-size:1.05rem;">2020</span>
     <ul style="margin:0; padding-left:1.1rem; line-height:1.7;">
       <li>
         <a href="https://doi.org/10.7554/eLife.59388" target="_blank" rel="noopener noreferrer">Gene regulation gravitates toward either addition or multiplication when combining the effects of two signals</a>
@@ -72,7 +72,7 @@ nav_order: 2
     </ul>
   </div>
   <div style="display:flex; gap:1.1rem; align-items:baseline; margin-top:1rem;">
-    <span style="flex:0 0 3.2rem; font-weight:700; color:#e8590c; font-size:1.05rem;">2019</span>
+    <span style="flex:0 0 3.2rem; font-weight:700; color:var(--accent-orange); font-size:1.05rem;">2019</span>
     <ul style="margin:0; padding-left:1.1rem; line-height:1.7;">
       <li>
         <a href="https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3000289" target="_blank" rel="noopener noreferrer">Resolving noise&ndash;control conflict by gene duplication</a>
@@ -81,7 +81,7 @@ nav_order: 2
     </ul>
   </div>
   <div style="display:flex; gap:1.1rem; align-items:baseline; margin-top:1rem;">
-    <span style="flex:0 0 3.2rem; font-weight:700; color:#e8590c; font-size:1.05rem;">2018</span>
+    <span style="flex:0 0 3.2rem; font-weight:700; color:var(--accent-orange); font-size:1.05rem;">2018</span>
     <ul style="margin:0; padding-left:1.1rem; line-height:1.7;">
       <li>
         <a href="https://www.nature.com/articles/s41467-018-05417-9" target="_blank" rel="noopener noreferrer">Statistical mechanics for metabolic networks during steady state growth</a>
@@ -90,7 +90,7 @@ nav_order: 2
     </ul>
   </div>
   <div style="display:flex; gap:1.1rem; align-items:baseline; margin-top:1rem;">
-    <span style="flex:0 0 3.2rem; font-weight:700; color:#e8590c; font-size:1.05rem;">2017</span>
+    <span style="flex:0 0 3.2rem; font-weight:700; color:var(--accent-orange); font-size:1.05rem;">2017</span>
     <ul style="margin:0; padding-left:1.1rem; line-height:1.7;">
       <li>
         <a href="https://www.science.org/doi/10.1126/science.aal4122" target="_blank" rel="noopener noreferrer">Effects of network modularity on the spread of perturbation impact in experimental metapopulations</a>
@@ -99,7 +99,7 @@ nav_order: 2
     </ul>
   </div>
   <div style="display:flex; gap:1.1rem; align-items:baseline; margin-top:1rem;">
-    <span style="flex:0 0 3.2rem; font-weight:700; color:#e8590c; font-size:1.05rem;">2015</span>
+    <span style="flex:0 0 3.2rem; font-weight:700; color:var(--accent-orange); font-size:1.05rem;">2015</span>
     <ul style="margin:0; padding-left:1.1rem; line-height:1.7;">
       <li>
         <a href="https://doi.org/10.1038/nature15765" target="_blank" rel="noopener noreferrer">Overflow metabolism in <em>E. coli</em> results from efficient proteome allocation</a>
@@ -108,7 +108,7 @@ nav_order: 2
     </ul>
   </div>
   <div style="display:flex; gap:1.1rem; align-items:baseline; margin-top:1rem;">
-    <span style="flex:0 0 3.2rem; font-weight:700; color:#e8590c; font-size:1.05rem;">2012</span>
+    <span style="flex:0 0 3.2rem; font-weight:700; color:var(--accent-orange); font-size:1.05rem;">2012</span>
     <ul style="margin:0; padding-left:1.1rem; line-height:1.7;">
       <li>
         <a href="https://www.science.org/doi/full/10.1126/science.1216882" target="_blank" rel="noopener noreferrer">Multidimensional optimality of microbial metabolism</a>

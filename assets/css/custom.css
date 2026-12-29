@@ -1,0 +1,35 @@
+/* Site-specific styles, loaded after the theme's CSS (see _layouts/default.liquid).
+   Text colors meet WCAG AA contrast (4.5:1) on the page and on the tinted cards. */
+
+:root {
+  --global-text-color-light: #6b6b6b;
+  --accent-blue: #1864ab;
+  --accent-green: #237032;
+  --accent-violet: #5f3dc4;
+  --accent-orange: #c2410c;
+}
+
+html[data-theme="dark"] {
+  --global-theme-color: #2fa6cb;
+  --global-text-color-light: #a0a0a0;
+  --accent-blue: #74c0fc;
+  --accent-green: #69db7c;
+  --accent-violet: #b197fc;
+  --accent-orange: #ffa94d;
+}
+
+/* The theme draws the year headings in its near-invisible divider color */
+.publications h2.bibliography {
+  color: var(--global-text-color-light);
+}
+
+/* Footer links have almost the same color as the text around them */
+footer a {
+  text-decoration: underline;
+}
+
+/* In dark mode, links and text are too similar to tell apart by color alone */
+html[data-theme="dark"] article p a,
+html[data-theme="dark"] article ul a {
+  text-decoration: underline;
+}

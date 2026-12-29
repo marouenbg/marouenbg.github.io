@@ -38,7 +38,7 @@ My primary appointment is in the Department of Medical Oncology at Dana-Farber C
 
 <div style="display:flex; flex-wrap:wrap; gap:1rem; margin:0.5rem 0 2.25rem;">
   <div style="flex:1 1 230px; background:rgba(77,171,247,0.10); border:1px solid rgba(77,171,247,0.28); border-radius:12px; padding:1rem 1.25rem;">
-    <h3 style="margin:0 0 .5rem; color:#1c7ed6;">Biology</h3>
+    <h2 style="margin:0 0 .5rem; font-size:1.75rem; color:var(--accent-blue);">Biology</h2>
     <ul style="margin:0; padding-left:1.1rem; line-height:1.6;">
       <li>Metabolic modeling in time and space</li>
       <li>Gene regulatory networks</li>
@@ -48,7 +48,7 @@ My primary appointment is in the Department of Medical Oncology at Dana-Farber C
     </ul>
   </div>
   <div style="flex:1 1 230px; background:rgba(47,158,68,0.10); border:1px solid rgba(47,158,68,0.28); border-radius:12px; padding:1rem 1.25rem;">
-    <h3 style="margin:0 0 .5rem; color:#2f9e44;">Methods</h3>
+    <h2 style="margin:0 0 .5rem; font-size:1.75rem; color:var(--accent-green);">Methods</h2>
     <ul style="margin:0; padding-left:1.1rem; line-height:1.6;">
       <li>Optimization (linear &amp; dynamic programming)</li>
       <li>High-dimensional statistics</li>
@@ -59,7 +59,7 @@ My primary appointment is in the Department of Medical Oncology at Dana-Farber C
     </ul>
   </div>
   <div style="flex:1 1 230px; background:rgba(151,117,250,0.10); border:1px solid rgba(151,117,250,0.28); border-radius:12px; padding:1rem 1.25rem;">
-    <h3 style="margin:0 0 .7rem; color:#7048e8;">Frameworks</h3>
+    <h2 style="margin:0 0 .7rem; font-size:1.75rem; color:var(--accent-violet);">Frameworks</h2>
     <div style="display:flex; flex-wrap:wrap; gap:.4rem;">
       <span style="background:rgba(151,117,250,0.16); border:1px solid rgba(151,117,250,0.32); border-radius:999px; padding:.25rem .7rem; font-size:.9rem;">Django</span>
       <span style="background:rgba(151,117,250,0.16); border:1px solid rgba(151,117,250,0.32); border-radius:999px; padding:.25rem .7rem; font-size:.9rem;">Pydantic</span>

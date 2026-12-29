@@ -51,24 +51,20 @@ jobs:
         run: |
           npm install -g purgecss
           purgecss -c purgecss.config.js
-      - name: Get Chromium version 🌐
-        # https://github.com/GoogleChromeLabs/chrome-for-testing?tab=readme-ov-file#other-api-endpoints
+      - name: Repair calc(var(--…)) mangled by CSS minifier 🩹
+        # The production CSS pass spaces out the hyphens of custom properties
+        # used inside calc() (e.g. var(--spacing) -> var( -  - spacing)),
+        # which is invalid and breaks the fixed-top navbar + spacing utilities.
         run: |
-          CHROMIUM_VERSION=$(wget -qO- https://googlechromelabs.github.io/chrome-for-testing/LATEST_RELEASE_STABLE | cut -d. -f1)
-          echo "Chromium version: $CHROMIUM_VERSION"
-          echo "CHROMIUM_VERSION=$CHROMIUM_VERSION" >> $GITHUB_ENV
-      - name: Setup Chrome 🌐
-        id: setup-chrome
-        uses: browser-actions/setup-chrome@v1
-        with:
-          chrome-version: ${{ env.CHROMIUM_VERSION }}
-      - name: Install chromedriver 🚗
-        run: |
-          npm install -g chromedriver@$CHROMIUM_VERSION
+          for f in _site/assets/css/*.css; do
+            perl -0pi -e 's{var\(\s+-[^)]*\)}{ (my $x=$&)=~s/\s+//g; $x }ge' "$f"
+          done
       - name: Run axe 🪓
         # https://github.com/dequelabs/axe-core-npm/tree/develop/packages/cli
+        # Uses the Chrome and ChromeDriver preinstalled on the runner, whose versions always match.
         run: |
+          PAGE="http://localhost:8080/${{ github.event.inputs.url || env.URL }}"
           npm install -g @axe-core/cli
-          npm install -g http-server
-          http-server _site/ &
-          axe --chromedriver-path $(npm root -g)/chromedriver/bin/chromedriver http://localhost:8080/${{ github.event.inputs.url || env.URL }} --load-delay=1500 --exit
+          python3 -m http.server 8080 --directory _site > /dev/null 2>&1 &
+          curl -sSf --retry 10 --retry-connrefused -o /dev/null "$PAGE"
+          axe --chromedriver-path "$CHROMEWEBDRIVER/chromedriver" "$PAGE" --load-delay=1500 --exit

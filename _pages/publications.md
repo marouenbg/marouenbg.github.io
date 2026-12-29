@@ -34,7 +34,7 @@ nav_order: 2
 <h2 id="papers-of-the-year" style="scroll-margin-top: 5rem;">Papers of the year</h2>
 
 <div style="background:rgba(255,169,77,0.10); border:1px solid rgba(255,169,77,0.30); border-radius:12px; padding:1.25rem 1.5rem; margin:1.25rem 0 2.75rem;">
-  <p style="margin:0 0 .5rem;">Two of the coolest papers I came across each year &mdash; work from the wider community that I keep coming back to, not my own.</p>
+  <p style="margin:0 0 .5rem;">Two of the coolest papers I came across each year.</p>
   <div style="display:flex; gap:1.1rem; align-items:baseline; margin-top:1rem;">
     <span style="flex:0 0 3.2rem; font-weight:700; color:#e8590c; font-size:1.05rem;">2026</span>
     <ul style="margin:0; padding-left:1.1rem; line-height:1.7;">

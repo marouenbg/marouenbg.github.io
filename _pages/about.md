@@ -26,8 +26,10 @@ latest_posts:
 
 <style>
   /* keep the headshot modest so it balances a short bio (no big white gap) */
-  .profile { max-width: 168px; margin-top: -1.75rem; }
+  .profile { max-width: 168px; }
   .profile img { width: 100%; height: auto; }
+  /* lift the photo next to the subtitle, except on phones where it would cover the text */
+  @media (min-width: 576px) { .profile { margin-top: -1.75rem; } }
 </style>
 
 My research is at the interface of genomics, machine learning, and network biology. I often combine tools from these disciplines to address fundamental questions about the functioning of biological systems. I develop open-source, parallel software that leverages high-dimensional biological data to model regulatory genomics, small molecule dynamics, and metabolism in time and space.
